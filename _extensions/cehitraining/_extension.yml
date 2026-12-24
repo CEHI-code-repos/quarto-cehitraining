@@ -12,3 +12,9 @@ contributes:
       template-partials:
         - typst/typst-show.typ
         - typst/typst-template.typ
+    pptx:
+      reference-doc: pptx/reference.pptx
+    revealjs:
+      theme: [default, revealjs/theme.scss]
+      logo: revealjs/logo.png
+      slide-number: true

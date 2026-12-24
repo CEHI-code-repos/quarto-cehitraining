@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+$font-family-sans-serif: "Open Sans", sans-serif;
+$presentation-heading-font: "Inter", sans-serif;
+$presentation-heading-font-weight: 700;
+$presentation-heading-color: #14145F;
+$body-color: #00246A;
+$link-color: #0074d9;
+$presentation-font-size-root: 32px;
+
+/*-- scss:rules --*/
+.reveal .slide-logo {
+  top: 16px;
+  right: 24px;
+  bottom: auto !important;
+  height: 60px;
+  max-height: 60px !important;
+}

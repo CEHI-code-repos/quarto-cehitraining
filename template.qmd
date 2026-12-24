@@ -3,6 +3,8 @@ title: "CEHI Training"
 format:
   cehitraining-docx: default
   cehitraining-typst: default
+  cehitraining-pptx: default
+  cehitraining-revealjs: default
 ---
 
 Files need for this exercise:
