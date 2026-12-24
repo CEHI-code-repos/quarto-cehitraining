@@ -1,0 +1,14 @@
+title: CEHI Training Templates
+version: 1.0.0
+contributes:
+  formats:
+    docx:
+      reference-doc: docx/reference.docx
+      filters:
+        - docx/filter.lua
+        - at: post-render
+          path: docx/callout.lua
+    typst:
+      template-partials:
+        - typst/typst-show.typ
+        - typst/typst-template.typ

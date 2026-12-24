@@ -1,0 +1,22 @@
+---
+title: "CEHI Training"
+format:
+  cehitraining-docx: default
+  cehitraining-typst: default
+---
+
+Files need for this exercise:
+
+--------------------------------------------------------------------------------
+
+**Goal**: Goal to be had.
+
+### First section
+
+1. First step
+   - A detail
+2. Second step
+
+::: {.callout-note}
+A note
+:::
